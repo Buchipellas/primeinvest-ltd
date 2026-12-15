@@ -18,18 +18,7 @@ import PlansPage from "./Components/PlansPage";
 import UserDashboard from "./Pages/UserDashboard";
 import AdminDashboard from "./Pages/AdminDashboard";
 
-function Home() {
-  return (
-    <>
-      <Home />
-      <Welcome />
-      <Services />
-      <CryptoTransactions />
-      <MissionSection />
-      <WhyChooseUs />
-    </>
-  );
-}
+
 
 function App() {
   const { pathname } = useLocation();
