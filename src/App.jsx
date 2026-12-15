@@ -137,7 +137,7 @@ function App() {
       {!hidePublicChrome && <Navbar />}
 
       <Routes>
-        <Route path="/" element={<HomePage />} />
+        <Route path="/" element={<Home />} />
         <Route path="/aboutus" element={<AboutUs />} />
         <Route path="/faq" element={<Faq />} />
         <Route path="/plans" element={<PlansPage />} />

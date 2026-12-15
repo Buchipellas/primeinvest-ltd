@@ -53,7 +53,7 @@ const quickLinks = [
 
 const accountLinks = [
   { label: "Contact us", to: "/contact" },
-  { label: "Client login", to: "/login" },
+  { label: "Login", to: "/login" },
   { label: "Create an account", to: "/register" },
 ];
 
@@ -142,7 +142,7 @@ function Footer({ onSubscribe }) {
           </div>
 
           <div>
-            <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-white">Client support</h2>
+            <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-white">Support</h2>
             <ul className="mt-5 space-y-3">
               {accountLinks.map((item) => (
                 <li key={item.to}>
