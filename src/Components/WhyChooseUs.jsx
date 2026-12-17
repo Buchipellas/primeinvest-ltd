@@ -15,7 +15,7 @@ const features = [
   {
     title: "Unique Asset Classes",
     description:
-      "Primevestcapitallimited looks for tokens that incentivize the core actions of a protocol and/or excel in developing novel mechanisms for smart contracts.",
+      "Growth Assets Ltd looks for tokens that incentivize the core actions of a protocol and/or excel in developing novel mechanisms for smart contracts.",
     icon: SlidersHorizontal,
   },
   {
@@ -40,7 +40,7 @@ function WhyChooseUs() {
         {/* Heading */}
         <div className="mb-14 text-center">
           <h2 className="text-3xl font-bold tracking-tight text-[#151515] md:text-4xl">
-            Why Choose Primevest?
+            Why Choose Growth Assets?
           </h2>
 
           <div className="mx-auto mt-5 h-[2px] w-20 bg-gray-300" />
